@@ -7,6 +7,21 @@
      <link href="styles.css" rel="stylesheet">
      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
     <title>Reggie J Dovener | Home</title>
+    <style>
+      .hobby-card {
+      border-radius: 1rem;
+      transition: transform 0.15s ease;
+    }
+
+    .hobby-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .emoji-badge {
+      font-size: 2rem;
+      line-height: 1;
+    }
+    </style>
   </head>
   <body class="d-flex flex-column min-vh-100">
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
@@ -43,16 +58,64 @@
     <br >
     <br >
     <div class="container">
-      <h3 align="center">I run and help out many projects and campaigns all around Wales and the UK! Look below to see some of my work!</h3>
-      <div class="card-body p-4">
-        <div class="emoji-badge mb-3">🍎</div>
-            <span class="badge text-bg-primary mb-2">The 8 Principles</span>
-                <h3 class="h5 fw-bold">Politics</h3>
-                 <p class="text-muted mb-0">
-                    The 8 Principles is a campaign I run to help young people get involved in politics and learn about the political system in the UK.
-                 </p>
+      <h3 align="center">I run and help out on many projects and campaigns all around Wales and the UK! Look below to see some of my work!</h3>
+      <section id="showcase" class="mb-5">
+       <div class="row g-4">
+          <div class="col-12 col-md-4">
+          <div class="card hobby-card h-100 shadow-sm border-0">
+          <div class="card-body p-4">
+            <div class="emoji-badge mb-3">🍎</div>
+                <span class="badge text-bg-primary mb-2">Democratic Education</span>
+                    <h3 class="h5 fw-bold">The 8 Principles</h3>
+                    <p class="text-muted mb-0">
+                        The 8 Principles is a campaign I run to help young people get involved in politics and learn about the political system in the UK.
+                    </p>
+                    <a href="mailto:hello@the8principles.uk" class="btn btn-outline-dark btn-lg fw-semibold">Send us an email!</a>
+                    <a href="http://www.the8principles.uk" class="btn btn-primary btn-lg fw-semibold">Learn More!</a>
+            </div>
         </div>
-    </div>
+        </div>
+        <div class="col-12 col-md-4">
+        <div class="card hobby-card h-100 shadow-sm border-0">
+        <div class="card-body p-4">
+            <div class="emoji-badge mb-3">💻</div>
+                <span class="badge text-bg-primary mb-2">Youth Voice</span>
+                    <h3 class="h5 fw-bold">Childnet Youth Advisory Board</h3>
+                    <p class="text-muted mb-0">
+                        I am a member of the Childnet Youth Advisory Board, which is a group of young people who advise Childnet on how to make the internet a safer place for children and young people. We meet monthly to discuss issues such as online safety, digital literacy, and online wellbeing.
+                    </p>
+                    <a href="https://www.childnet.com/what-we-do/our-projects/youth-advisory-board/" class="btn btn-primary btn-lg fw-semibold">Learn More!</a>
+            </div>
+        </div>
+        </div>
+        <div class="col-12 col-md-4">
+        <div class="card hobby-card h-100 shadow-sm border-0">
+        <div class="card-body p-4">
+            <div class="emoji-badge mb-3">💻</div>
+                <span class="badge text-bg-primary mb-2">Youth Voice</span>
+                    <h3 class="h5 fw-bold">EdTech Youth Advisory Board</h3>
+                    <p class="text-muted mb-0">
+                        I am a member of the EdTech Youth Advisory Board with the 5Rights Foundation, which is a group of young people who advise on how to make educational technology more accessible and inclusive for children and young people. 
+                    </p>
+                    <a href="https://www.digital-futures-for-children.net/our-work/edtech-future/" class="btn btn-primary btn-lg fw-semibold">Learn More!</a>
+            </div>
+        </div>
+        </div>
+        <div class="col-12 col-md-4">
+        <div class="card hobby-card h-100 shadow-sm border-0">
+        <div class="card-body p-4">
+            <div class="emoji-badge mb-3">🏴󠁧󠁢󠁷󠁬󠁳󠁿</div>
+                <span class="badge text-bg-primary mb-2">Politics</span>
+                    <h3 class="h5 fw-bold">Plaid Cymru</h3>
+                    <p class="text-muted mb-0">
+                        I am a member of Plaid Cymru, a political party in Wales dedicated to promoting Welsh independence and social justice.
+                    </p>
+                    <a href="https://www.plaid.cymru/" class="btn btn-primary btn-lg fw-semibold">Learn More!</a>
+            </div>
+        </div>
+      </div>
+      </div>
+    </section>
     <!-- Footer -->
 <footer class="text-center text-lg-start bg-body-tertiary text-muted mt-auto">
   <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
